@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NERO - Gestão de Gado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>NERO</h1>
+    <p>Núcleo de Estratégia e Rastreio Otimizado</p>
+  </header>
+
+  <main class="container">
+    <!-- Formulário de Cadastro -->
+    <section class="card">
+      <h2>Cadastrar Novo Animal</h2>
+      <form id="form-animal">
+        <div class="form-group">
+          <label for="brinco">Número do Brinco:</label>
+          <input type="text" id="brinco" required placeholder="Ex: 1024">
+        </div>
+
+        <div class="form-group">
+          <label for="raca">Raça:</label>
+          <input type="text" id="raca" required placeholder="Ex: Nelore">
+        </div>
+
+        <div class="form-group">
+          <label for="sexo">Sexo:</label>
+          <select id="sexo" required>
+            <option value="MACHO">Macho</option>
+            <option value="FEMEA">Fêmea</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="dataNascimento">Data de Nascimento:</label>
+          <input type="date" id="dataNascimento" required>
+        </div>
+
+        <button type="submit" class="btn-salvar">Salvar Animal</button>
+      </form>
+    </section>
+
+    <!-- Tabela de Listagem -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Rebanho Cadastrado</h2>
+        <button id="btn-carregar" class="btn-atualizar">Atualizar Lista</button>
+      </div>
+
+      <table class="tabela-animais">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Brinco</th>
+            <th>Raça</th>
+            <th>Sexo</th>
+            <th>Data Nasc.</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-corpo">
+          <!-- O JavaScript inserirá as linhas aqui dinamicamente -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
